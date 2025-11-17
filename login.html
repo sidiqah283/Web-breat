@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Sidiqah Bakery</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/PesonaCoding/modern-alert@main/modern-alert.css"
+    />
+    <script src="https://cdn.jsdelivr.net/gh/PesonaCoding/modern-alert@main/modern-alert.js"></script>
+  </head>
+  <body>
+    <!--login-->
+    <div class="login-container">
+      <div id="login-form" class="login-card">
+        <h2>Login</h2>
+        <div class="input-group">
+          <input
+            type="text"
+            id="username"
+            name="username"
+            required
+            placeholder="Username"
+          />
+        </div>
+        <div class="input-group">
+          <input
+            type="password"
+            id="password"
+            name="password"
+            required
+            placeholder="Password"
+          />
+        </div>
+        <div class="show-pass">
+          <span class="p">Tampilkan password</span>
+          <input id="show" type="checkbox" />
+        </div>
+        <button onclick="login()">Masuk</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+      // show password
+      const show = document.getElementById("show");
+      const pass = document.getElementById("password")
+
+      show.addEventListener("change", () => {
+        if (show.checked) {
+          pass.type = "text";
+        } else {
+          pass.type = "password";
+        }
+      });
+    </script>
+  </body>
+</html>

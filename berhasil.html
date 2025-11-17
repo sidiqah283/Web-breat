@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pesanan berhasil dibuat</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container-info">
+      <div class="center">
+        <img
+          src="https://fands.infinityfreeapp.com/pixelite/uploads/68f9c21498b33_1761198612.jpg"
+          alt="ilustrasi"
+          width="200"
+        />
+        <h2 class="info-h2">Yeyyy pesanan Anda berhasil dibuat</h2>
+        <div class="garis"></div>
+        <h3 class="info-h3">Informasi Pesanan</h3>
+        <div class="informasi">
+          <table>
+            <tr>
+              <th>Nama</th>
+              <td>:</td>
+              <td><span id="info-nama"></span></td>
+            </tr>
+            <tr>
+              <th>Email</th>
+              <td>:</td>
+              <td><span id="info-email"></span></td>
+            </tr>
+            <tr>
+              <th>WhatsApp</th>
+              <td>:</td>
+              <td><span id="info-wa"></span></td>
+            </tr>
+          </table>
+
+          <table>
+            <tr>
+              <th>Alamat</th>
+              <td>:</td>
+              <td><span id="info-alamat"></span></td>
+            </tr>
+            <tr>
+              <th>Pembayaran</th>
+              <td>:</td>
+              <td><span id="info-metode"></span></td>
+            </tr>
+            <tr>
+              <th>Pesanan</th>
+              <td>:</td>
+              <td><span id="info-pesanan"></span></td>
+            </tr>
+          </table>
+        </div>
+        <div class="status-btn">
+          <p class="status">
+            <b>Status Pesanan</b> : Pesanan sedang disiapkan
+          </p>
+          <button onclick="btn_menu()" class="btn-menu">Kembali</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="berhasil.js"></script>
+    <script src="script.js"></script>
+    <script>
+      function btn_menu() {
+        window.location.href = "index.html"
+        sessionStorage.clear()
+      }
+
+      if (sessionStorage.getItem("beriAkses") !== "true") {
+        window.location.href = "akses_ditolak.html";
+      }
+    </script>
+  </body>
+</html>
